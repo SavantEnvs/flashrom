@@ -1,0 +1,1 @@
+emulate=SST25VF040.REMS,erase_to_zero=yes

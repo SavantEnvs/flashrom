@@ -1,0 +1,8 @@
+project: savantenvs/flashrom
+target: flashrom_layout_file
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/flashrom_layout_file/testsuite
+cmds:
+  - cmd: /mayhem/flashrom-fuzz -p dummy:bus=prog,emulate=VARIABLE_SIZE,size=65536 -c "Opaque flash chip" -l @@ -i a -r out.bin
+    timeout: 10

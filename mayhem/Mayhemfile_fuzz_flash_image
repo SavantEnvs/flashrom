@@ -1,0 +1,9 @@
+project: savantenvs/flashrom
+target: fuzz_flash_image
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_flash_image/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_flash_image
+    libfuzzer: true
+    timeout: 5
