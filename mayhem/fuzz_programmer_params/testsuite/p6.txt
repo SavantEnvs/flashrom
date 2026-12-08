@@ -1,0 +1,1 @@
+emulate=M25P10.RES,spi_rdid_size=0

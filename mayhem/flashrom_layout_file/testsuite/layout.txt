@@ -1,0 +1,3 @@
+0000:0fff desc
+1000:7fff a
+8000:ffff bios

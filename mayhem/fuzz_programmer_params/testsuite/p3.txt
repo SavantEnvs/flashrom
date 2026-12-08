@@ -1,0 +1,1 @@
+emulate=VARIABLE_SIZE,size=8192,bus=prog

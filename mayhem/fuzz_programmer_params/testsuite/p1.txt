@@ -1,0 +1,1 @@
+emulate=MX25L6436,spi_write_256_chunksize=5

@@ -1,0 +1,1 @@
+emulate=W25Q128FV,hwwp=yes,spi_status=0x9c

@@ -1,0 +1,1 @@
+emulate=SST25VF032B,spi_blacklist=0302,spi_ignorelist=05

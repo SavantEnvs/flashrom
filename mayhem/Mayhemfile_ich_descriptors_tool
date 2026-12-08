@@ -1,0 +1,8 @@
+project: savantenvs/flashrom
+target: ich_descriptors_tool
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ich_descriptors_tool/testsuite
+cmds:
+  - cmd: /mayhem/ich_descriptors_tool -f @@
+    timeout: 5
